@@ -1,0 +1,8 @@
+[
+{
+  "directory": "/home/mihalic2040/work/OpenEngine/build",
+  "command": "/usr/bin/c++  -I/home/mihalic2040/work/OpenEngine/include -std=gnu++17 -o CMakeFiles/open_engine.dir/src/main.cpp.o -c /home/mihalic2040/work/OpenEngine/src/main.cpp",
+  "file": "/home/mihalic2040/work/OpenEngine/src/main.cpp",
+  "output": "CMakeFiles/open_engine.dir/src/main.cpp.o"
+}
+]

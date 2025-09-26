@@ -1,0 +1,3 @@
+/home/mihalic2040/work/OpenEngine/build/CMakeFiles/open_engine.dir
+/home/mihalic2040/work/OpenEngine/build/CMakeFiles/edit_cache.dir
+/home/mihalic2040/work/OpenEngine/build/CMakeFiles/rebuild_cache.dir
